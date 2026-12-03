@@ -1,0 +1,9 @@
+# Chat sessions: every session folder (and every answer inside it) stays local
+sessions/*
+!sessions/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json
